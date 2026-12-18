@@ -34,18 +34,7 @@ and payments.
 - Views and indexes
 - Entity relationship modelling
 
-## Database Design
-
-![Entity Relationship Diagram](documentation/erd.png)
-
-## Getting Started
-
-1. Download or clone this repository.
-2. Open ssoms.db using DB Browser for SQLite.
-3. Navigate to the Execute SQL tab.
-4. Run the example queries in the sql directory.
-
-## Learning Outcomes
+## Outcomes
 
 - Relational database modelling
 - Data integrity and normalisation
